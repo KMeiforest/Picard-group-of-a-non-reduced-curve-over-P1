@@ -13,4 +13,5 @@ The files
 - NewMethods.m
 - TestForText.m
 have to be attached to MAGMA for this to work.
+
 TestExecute.m contains code that can be used to generate examples, and these examples are in the thesis. SimpleExample.m contains code to explicitly calculate a small example, and in particular show the in-between-steps, and output LaTeX code. Some typos were later fixed in the finished version.
