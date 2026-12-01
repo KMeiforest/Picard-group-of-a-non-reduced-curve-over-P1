@@ -1,0 +1,12 @@
+// replace <Path> to the path where the files are.
+
+Attach("/home/<Path>/scr/helper_intrinsics.m");
+Attach("/home/<Path>/scr/fractions_intrinsic.m");
+Attach("/home/<Path>/scr/Basis_of_kernel.m");
+Attach("/home/<Path>/scr/Coefficient_rings.m");
+Attach("/home/<Path>/scr/Curve_over_P1.m");
+Attach("/home/<Path>/scr/MordellWeilGroup.m");
+Attach("/home/<Path>/scr/H1_Isomorphism.m");
+Attach("/home/<Path>/scr/Reduction.m");
+Attach("/home/<Path>/scr/NewMethods.m");
+Attach("/home/<Path>/scr/TestForText.m");
